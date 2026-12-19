@@ -52,6 +52,26 @@
 
 </div>
 
+## Contribution Activity
+
+<div align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/rizkim1238/rizkim1238/output/pacman-contribution-graph-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/rizkim1238/rizkim1238/output/pacman-contribution-graph.svg"
+    />
+    <img
+      alt="Pacman Contribution Graph"
+      src="https://raw.githubusercontent.com/rizkim1238/rizkim1238/output/pacman-contribution-graph-dark.svg"
+      width="100%"
+    />
+  </picture>
+</div>
+
 ---
 
 ### 📊 GitHub Stats
