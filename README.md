@@ -89,6 +89,3 @@ Database, Server & Tools
   <img src="./assets/footer.svg" width="100%" alt="Thanks for Visiting! — Blue Fire Footer" />
 </div>
 
-<div align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Thanks for visiting" />
-</div>
