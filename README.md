@@ -85,3 +85,7 @@ Database, Server & Tools
   <br/>
   <img src="https://streak-stats.demolab.com?user=zackalb&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </div>
+
+<div align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Thanks for visiting" />
+</div>
