@@ -1,12 +1,8 @@
 <div align="center">
-  <!-- Animasi Typing Header -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Zaka+U.+Albab+%F0%9F%91%8B;Full-Stack+Web+%26+Mobile+Developer;UI%2FUX+Designer+from+Indonesia" alt="Typing SVG" />
-  </a>
+  <!-- Animated Sakura Video Background Header -->
+  <img src="./assets/header.svg" width="100%" alt="Hi there, I'm Zaka U. Albab — Header" />
 
-  <p>
-    Software Engineering (PPLG) student at <b>SMKN 1 Ciamis</b> passionate about building clean, functional web & mobile applications.
-  </p>
+  <br /><br />
 
   <!-- Social Media Badges -->
   <p>
@@ -19,7 +15,7 @@
     <a href="https://wa.me/6281224868150" target="_blank">
       <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
     </a>
-    <a href="zackalbab08@gmail.com">
+    <a href="mailto:zackalbab08@gmail.com">
       <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
     </a>
   </p>
@@ -84,6 +80,13 @@ Database, Server & Tools
 <div align="center">
   <br/>
   <img src="https://streak-stats.demolab.com?user=zackalb&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+</div>
+
+<br />
+
+<div align="center">
+  <!-- Animated Blue Fire Footer -->
+  <img src="./assets/footer.svg" width="100%" alt="Thanks for Visiting! — Blue Fire Footer" />
 </div>
 
 <div align="center">
